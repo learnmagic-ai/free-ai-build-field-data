@@ -1,0 +1,13 @@
+finding_id,finding,value,numerator,denominator,unit,date_from,date_to,source,notes
+1,Visitors on a phone,91.1,3252,3571,people,2026-09-14,2026-12-04,posthog,Device type as reported by the browser. Tablets and computers make up the rest.
+2,Visitors inside the Facebook or Instagram app browser,95.1,2058,2165,people,2026-11-03,2026-12-04,posthog,"Recorded from 3 November, when we started noting the in-app browser."
+3,Visitors who stayed 10 seconds or more,73,2606,3571,people,2026-09-14,2026-12-04,posthog,
+4,Visitors who reached the setup section of the homepage,12.7,452,3549,people,2026-09-25,2026-12-04,posthog,"Of all visitors since the date, on any page, so people who never opened the homepage count in the denominator."
+5,Homepage visitors who started a demo build,3.2,78,2415,people,2026-11-03,2026-12-04,posthog,A start is a build that began or was left while building. Denominator: people who opened the homepage or a shared demo page.
+6,Starters whose build began from the ad sentence already typed in the box,64.4,47,73,people,2026-11-03,2026-12-04,posthog,The rest typed their own idea or tapped a suggestion. 5 starters whose starting point was not recorded are left out.
+7,Starters who saw a finished result,52.6,41,78,people,2026-11-03,2026-12-04,posthog,
+8a,"Time from tapping build to a result, median",39,25,48,builds,2026-11-03,2026-12-04,posthog,"Numerator: results that arrived within this time. 48 results came from 41 people, because some built more than once."
+8b,"Time from tapping build to a result, 75th percentile",62,37,48,builds,2026-11-03,2026-12-04,posthog,Numerator: results that arrived within this time.
+9a,Starters who left the page while it was building,75.6,59,78,people,2026-11-03,2026-12-04,posthog,Left means the tab was hidden or closed mid-build (for example switching apps). It does not mean they gave up.
+9b,"Of those who left mid-build, people whose result still arrived on their screen",37.3,22,59,people,2026-11-03,2026-12-04,posthog,Counted when the page recorded the result. We cannot tell whether every one of them came back to look.
+10,Visitors in the Philippines,91.6,3271,3571,people,2026-09-14,2026-12-04,posthog,Country is worked out by our analytics provider from the connection; the IP address is not stored. Most visitors came from ads shown in the Philippines.
